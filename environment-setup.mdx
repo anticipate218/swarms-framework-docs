@@ -77,7 +77,7 @@ The fastest way to get started is to create a `.env` file in your project root:
 </ParamField>
 
 <ParamField path="SWARMS_GLOBAL_LOGGER_ON" type="bool" default="True">
-  Master switch for Swarms logging. Set it to `False` to turn every Swarms log off: nothing is printed to the console and no log files are written, whatever `SWARMS_LOG_FILES` says. Your own Loguru calls keep working. Read once, when `swarms` is imported.
+  Master switch for Swarms logging. Set it to `False` to turn every Swarms log off: nothing is printed to the console and no log files are written, whatever `SWARMS_LOG_FILES` says. Your own Loguru calls keep working. Swarms reads this setting once at import. You can still use Python’s `warnings` module to control `UserWarning` and its subclasses.
 </ParamField>
 
 <ParamField path="SWARMS_STRICT_MODEL_CHECK" type="bool" default="False">
